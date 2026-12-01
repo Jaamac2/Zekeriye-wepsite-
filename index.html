@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zekeriye Tech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Zekeriye Tech</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <h1>Welcome to Zekeriye Tech</h1>
+        <p>Explore the World of Technology</p>
+        <a href="#services" class="btn">Explore More</a>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>We explore computers, programming and technology.</p>
+    </section>
+
+    <section id="services">
+        <h2>Our Services</h2>
+
+        <div class="services-container">
+
+            <div class="service-card" onclick="showLesson('Computer Technology')">
+                <h3>Computer Technology</h3>
+                <p>Learn computer basics.</p>
+            </div>
+
+            <div class="service-card" onclick="window.location.href='programming.html'">
+                <h3>Programming</h3>
+                <p>Learn coding languages.</p>
+            </div>
+
+            <div class="service-card" onclick="showLesson('Cybersecurity')">
+                <h3>Cybersecurity</h3>
+                <p>Learn computer security.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Welcome to Zekeriye Tech!</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
